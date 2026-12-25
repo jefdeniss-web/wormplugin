@@ -1,0 +1,12 @@
+name: WormPlugin
+version: '1.0'
+main: me.worm.WormPlugin
+api-version: '26.4'
+commands:
+  worm:
+    description: Стадии червя
+    usage: /worm <1-5|reset>
+    permission: worm.admin
+permissions:
+  worm.admin:
+    default: op
